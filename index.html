@@ -140,6 +140,98 @@
   @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
   @media (max-height: 760px) { body { padding-top: 18px; padding-bottom: 20px; } .tagline { margin-bottom: 15px; } .panel { padding: 18px; } .clock { width: min(48vw, 205px); margin-bottom: 16px; } .meta { margin-bottom: 15px; } }
 </style>
+
+
+  <style>
+  body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #111827;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+
+  .emergency-btn {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 32px;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #ffffff;
+    background: linear-gradient(135deg, #ef4444 0%, #b91c1c 100%);
+    border: 2px solid #fca5a5;
+    border-radius: 50px;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7);
+    animation: pulse-ring 1.6s infinite cubic-bezier(0.66, 0, 0, 1);
+    transition: transform 0.2s ease, background 0.2s ease;
+  }
+
+  .emergency-btn:hover {
+    transform: scale(1.05);
+    background: linear-gradient(135deg, #dc2626 0%, #991b1b 100%);
+  }
+
+  .emergency-btn:active {
+    transform: scale(0.97);
+  }
+
+  /* Icon animations */
+  .icon-sos {
+    display: inline-block;
+    font-size: 1.4rem;
+    animation: shake 2s infinite;
+  }
+
+  .icon-siren {
+    display: inline-block;
+    font-size: 1.4rem;
+    animation: flash 1s infinite alternate;
+  }
+
+  /* Expanding red radar pulse */
+  @keyframes pulse-ring {
+    0% {
+      box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.75);
+    }
+    70% {
+      box-shadow: 0 0 0 22px rgba(239, 68, 68, 0);
+    }
+    100% {
+      box-shadow: 0 0 0 0 rgba(239, 68, 68, 0);
+    }
+  }
+
+  /* Subtle urgency shake for SOS */
+  @keyframes shake {
+    0%, 100% { transform: rotate(0deg); }
+    10%, 30% { transform: rotate(-10deg); }
+    20%, 40% { transform: rotate(10deg); }
+    50% { transform: rotate(0deg); }
+  }
+
+  /* Flashing brightness for Siren */
+  @keyframes flash {
+    from {
+      opacity: 0.7;
+      transform: scale(0.95);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1.15);
+      filter: drop-shadow(0 0 8px #fef08a);
+    }
+  }
+</style>
+  
+  
 </head>
 <body>
 <div class="aurora"></div><div class="landscape"></div>
@@ -161,6 +253,14 @@
       <p class="quote-author" id="quote-author">HumanR✵B✵T</p>
     </div>
     <!-- <a href="https://iamsdbhosale.github.io/HumanRobot/sdbhosale.html" target="_blank">click here to know me</a> -->
+
+      <!-- Replace tel:112 with your required emergency number -->
+  <a href="public_sos.html" class="emergency-btn" role="button">
+    <span class="icon-sos">🆘</span>
+    <span>An emergency or urgent call</span>
+    <span class="icon-siren">🚨</span>
+  </a>
+    
     <a href="https://iamsdbhosale.github.io/HumanRobot/sdbhosale.html">सचिन लक्ष्मी दिनेश भोसले - "Please forgive any mistakes, as I am driven by HumanRobot_GPT"</a>
   </section>
   <div class="footer">COURAGE · HERITAGE · INNOVATION · INTELLIGENCE · TOMORROW</div>
