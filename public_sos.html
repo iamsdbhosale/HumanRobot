@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#081225">
+<title>HumanRobot_GPT | Public SOS Profile</title>
+<style>
+:root{--bg:#07111f;--panel:#101c31;--panel2:#14233b;--cyan:#7dd3fc;--violet:#a78bfa;--green:#34d399;--red:#fb7185;--txt:#eaf2ff;--muted:#aebed5;--line:#293a54}
+*{box-sizing:border-box}
+body{margin:0;color:var(--txt);font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.6;background:radial-gradient(circle at 10% 0%,#15334a 0,transparent 35%),radial-gradient(circle at 100% 100%,#25204c 0,transparent 34%),var(--bg)}
+a{color:var(--cyan);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{width:min(1080px,calc(100% - 28px));margin:auto}
+header{padding:24px 0 12px}
+nav,.card{border:1px solid var(--line);background:linear-gradient(145deg,#101c31ee,#0c1729f5);border-radius:20px;box-shadow:0 16px 40px #0005}
+nav{padding:14px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.05em}
+.logo{width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,var(--cyan),var(--violet));display:grid;place-items:center;color:#07111f;font-size:1.25rem}
+nav a{color:var(--muted);margin-left:10px;font-size:.92rem}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:20px;margin:22px 0}
+.card{padding:24px}
+.tag{display:inline-block;color:var(--cyan);border:1px solid #7dd3fc66;background:#7dd3fc12;border-radius:999px;padding:5px 12px;font-size:.76rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.1;margin:15px 0 12px;letter-spacing:-.04em}
+.gradient{background:linear-gradient(90deg,var(--cyan),#86efac,var(--violet));background-clip:text;color:transparent}
+.lead{color:var(--muted);max-width:65ch}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{border:1px solid var(--line);border-radius:12px;padding:11px 15px;display:inline-flex;justify-content:center;align-items:center;gap:8px;font-weight:750;color:var(--txt);background:#ffffff08;cursor:pointer;font:inherit;text-decoration:none}
+.btn:hover{filter:brightness(1.12);text-decoration:none}
+.primary{background:linear-gradient(135deg,var(--cyan),var(--violet));color:#07111f;border:0}
+.alert{border:1px solid #fb718566;background:#fb718510;border-radius:14px;padding:13px 15px;color:#ffd5dc;margin-top:18px}
+.profile{display:flex;align-items:center;gap:16px;margin-bottom:16px}
+.avatar{width:88px;height:88px;border-radius:50%;border:3px solid #7dd3fc88;background:linear-gradient(135deg,#19364c,#30244c);display:grid;place-items:center;font-size:2.2rem}
+.profile h2{margin:0;font-size:1.4rem}
+.role{color:var(--cyan);font-weight:700;font-size:.9rem}
+.info{display:grid;gap:10px}
+.item{padding:12px;border:1px solid var(--line);border-radius:13px;background:#ffffff04}
+.item strong{display:block;font-size:.82rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.item span{overflow-wrap:anywhere}
+section{margin:22px 0}
+h2{margin:0 0 14px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.small{color:var(--muted);font-size:.92rem}
+.contact-card{border:1px solid var(--line);border-radius:14px;padding:15px;background:#ffffff05}
+.contact-card h3{margin:0 0 6px}
+.contact-card p{margin:0;color:var(--muted)}
+.locationbox{border:1px solid #34d39955;background:#34d39909;border-radius:16px;padding:16px}
+#locationStatus{white-space:pre-wrap;color:var(--muted);margin-top:10px}
+footer{text-align:center;padding:24px 0 45px;color:var(--muted);font-size:.9rem}
+hr{border:0;border-top:1px solid var(--line);margin:18px 0}
+@media(max-width:800px){.hero,.grid2{grid-template-columns:1fr}.grid3{grid-template-columns:1fr}.card{padding:18px}nav{align-items:flex-start}}
+@media print{body{background:#fff;color:#111}.card,nav{box-shadow:none;background:#fff;border:1px solid #aaa}.muted,.small,.lead{color:#333}.actions,.locationbox button,nav{display:none}a{color:#111}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<nav>
+<div class="brand"><div class="logo">✵</div><span>HumanRobot_GPT</span></div>
+<div><a href="https://humanrobot.in/">Home</a><a href="#emergency">Emergency</a><a href="#location">Location</a><a href="#privacy">Privacy</a></div>
+</nav>
+<div class="hero">
+<div class="card">
+<span class="tag">Public Emergency Profile</span>
+<h1>HumanRobot_GPT<br><span class="gradient">SOS Profile</span></h1>
+<p class="lead">A quick-access emergency information page. If you are helping me, use the contact options below and follow the emergency guidance.</p>
+<div class="actions">
+<a class="btn primary" href="tel:+919503103805">☎ Call Profile Owner</a>
+<a class="btn" href="mailto:sachinbhosale@karmayogi.org.in">✉ Email</a>
+<button class="btn" onclick="sharePage()">↗ Share Profile</button>
+<button class="btn" onclick="window.print()">⎙ Print</button>
+</div>
+<div class="alert"><strong>In an immediate emergency:</strong> contact local emergency services first. In India, dial <a href="tel:112">112</a>.</div>
+</div>
+<div class="card">
+<div class="profile"><div class="avatar" aria-label="profile icon">🤖</div><div><h2>Sachin Bhosale</h2><div class="role">Educator • QA • Innovator</div><div class="small">HumanRobot_GPT | Validating Life | Web∞</div></div></div>
+<div class="info">
+<div class="item"><strong>Phone</strong><span><a href="tel:+919503103805">+91 95031 03805</a></span></div>
+<div class="item"><strong>Email</strong><span><a href="mailto:sachinbhosale@karmayogi.org.in">sachinbhosale@karmayogi.org.in</a></span></div>
+<div class="item"><strong>Region</strong><span>Pandharpur, Maharashtra, India</span></div>
+</div>
+</div>
+</div>
+</header>
+<main class="wrap">
+<section id="emergency" class="card">
+<h2>Emergency Contacts</h2>
+<p class="small">Replace these placeholders with trusted contacts before publishing. Their phone numbers are intentionally not guessed.</p>
+<div class="grid3">
+<div class="contact-card"><h3>Primary Contact</h3><p><strong>Name:</strong> Add trusted contact</p><p><strong>Phone:</strong> Add phone number</p><p><a class="btn" href="#" onclick="alert('Edit this page and add the contact number in the tel: link and text.');return false">Contact details pending</a></p></div>
+<div class="contact-card"><h3>Secondary Contact</h3><p><strong>Name:</strong> Add trusted contact</p><p><strong>Phone:</strong> Add phone number</p><p class="small">Add a second trusted person</p></div>
+<div class="contact-card"><h3>Emergency Services</h3><p><strong>India:</strong> 112</p><p><a class="btn primary" href="tel:112">☎ Call 112</a></p></div>
+</div>
+</section>
+<section id="map" class="card">
+<h2>My Location on Google Maps</h2>
+<p class="small">Map view for the profile location. This embedded map is publicly visible.</p>
+<div style="position:relative;width:100%;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:16px;border:1px solid var(--line);">
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3801.6719981281963!2d75.29874227391309!3d17.665687394730934!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc419ed1879e26b%3A0xaed36e7250979c2e!2sSachin%20Laxmi%20Dinesh%20Bhosale!5e0!3m2!1sen!2sin!4v1795925853612!5m2!1sen!2sin" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+</section>
+<section id="location" class="card">
+<h2>Share My Current Location (when I choose)</h2>
+<p class="small">This page does not track location in the background. Tap the button to request a location from your browser, then share the link yourself.</p>
+<div class="locationbox">
+<button class="btn primary" onclick="getLocation()">◎ Get Location & Create Share Link</button>
+<div id="locationStatus" role="status" aria-live="polite">Location has not been requested.</div>
+<div id="locationActions" class="actions"></div>
+</div>
+</section>
+<section class="grid2">
+<div class="card">
+<h2>Helpful Information</h2>
+<p class="small">Use this section to add only information you are comfortable making public. Consider keeping medical details private or in your phone's lock-screen emergency information.</p>
+<div class="info">
+<div class="item"><strong>Medical notes</strong><span>Not publicly provided</span></div>
+<div class="item"><strong>Allergies / medication</strong><span>Not publicly provided</span></div>
+<div class="item"><strong>Blood group</strong><span>Not publicly provided</span></div>
+</div>
+</div>
+<div class="card" id="privacy">
+<h2>Privacy & Safety</h2>
+<ul class="small">
+<li>This page is public if hosted on a publicly accessible website.</li>
+<li>Do not add sensitive data such as passwords, ID numbers, or a home address.</li>
+<li>Current location is requested only after tapping the location button.</li>
+<li>Keep your phone's built-in Emergency SOS and emergency contacts configured too.</li>
+<li>Review and update the page periodically.</li>
+</ul>
+</div>
+</section>
+</main>
+<footer class="wrap">✵ HumanRobot_GPT • Validating Life | Web∞<br>Emergency profile webpage — share responsibly.</footer>
+<script>
+async function sharePage(){
+  const data={title:"HumanRobot_GPT – Public SOS Profile",text:"Emergency profile and contact details",url:location.href};
+  if(navigator.share){try{await navigator.share(data)}catch(e){}}
+  else if(navigator.clipboard){try{await navigator.clipboard.writeText(location.href);alert("Profile link copied.")}catch(e){alert("Copy this profile URL from your browser address bar.")}}
+  else alert("Copy this profile URL from your browser address bar.");
+}
+function getLocation(){
+ const status=document.getElementById("locationStatus"),actions=document.getElementById("locationActions");
+ actions.innerHTML="";
+ if(!navigator.geolocation){status.textContent="Geolocation is not supported by this browser.";return}
+ status.textContent="Requesting location permission…";
+ navigator.geolocation.getCurrentPosition(pos=>{
+   const lat=pos.coords.latitude,lon=pos.coords.longitude;
+   const url=`https://maps.google.com/?q=${lat},${lon}`;
+   status.textContent="Location link created. Share it only with someone you trust.";
+   const a=document.createElement("a");a.className="btn primary";a.href=url;a.target="_blank";a.rel="noopener";a.textContent="Open Location in Google Maps";actions.appendChild(a);
+   const b=document.createElement("button");b.className="btn";b.textContent="Share Location Link";
+   b.onclick=async()=>{if(navigator.share){try{await navigator.share({title:"My current location",url})}catch(e){}}else if(navigator.clipboard){await navigator.clipboard.writeText(url);alert("Location link copied.")}else prompt("Copy location link:",url)};actions.appendChild(b);
+ },err=>{status.textContent="Location could not be retrieved. Check browser permission and try again. ("+err.message+")"},{enableHighAccuracy:true,timeout:15000,maximumAge:0});
+}
+</script>
+</body>
+</html>
