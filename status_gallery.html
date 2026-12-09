@@ -92,7 +92,7 @@
   <main>
     <div class="intro">
       <h2>Image Gallery</h2>
-      <span class="count">33 images</span>
+      <span class="count">34 images</span>
     </div>
     <section class="gallery" aria-label="Image gallery">
       <button class="gallery-item" data-index="34" aria-label="Open image s34"><img src="img/s34.png" alt="Gallery image s34" loading="lazy"></button> 
@@ -142,7 +142,7 @@
 
   <script>
     (() => {
-      const imageSources = Array.from({ length: 33 }, (_, i) => `img/s${33 - i}.png`);
+      const imageSources = Array.from({ length: 34 }, (_, i) => `img/s${34 - i}.png`);
       const lightbox = document.getElementById("lightbox");
       const lightboxImage = document.getElementById("lightboxImage");
       const counter = document.getElementById("imageCounter");
@@ -151,7 +151,7 @@
       function showImage(index) {
         currentIndex = (index + imageSources.length) % imageSources.length;
         lightboxImage.src = imageSources[currentIndex];
-        lightboxImage.alt = `Gallery image ${33 - currentIndex}`;
+        lightboxImage.alt = `Gallery image ${34 - currentIndex}`;
         counter.textContent = `${currentIndex + 1} / ${imageSources.length}`;
       }
       function openViewer(index) {
