@@ -151,7 +151,7 @@
 
   <script>
     (() => {
-      const imageSources = Array.from({ length: 42 }, (_, i) => `img/s${42 - i}.png`);
+      const imageSources = Array.from({ length: 43 }, (_, i) => `img/s${43 - i}.png`);
       const lightbox = document.getElementById("lightbox");
       const lightboxImage = document.getElementById("lightboxImage");
       const counter = document.getElementById("imageCounter");
@@ -160,7 +160,7 @@
       function showImage(index) {
         currentIndex = (index + imageSources.length) % imageSources.length;
         lightboxImage.src = imageSources[currentIndex];
-        lightboxImage.alt = `Gallery image ${42 - currentIndex}`;
+        lightboxImage.alt = `Gallery image ${43 - currentIndex}`;
         counter.textContent = `${currentIndex + 1} / ${imageSources.length}`;
       }
       function openViewer(index) {
