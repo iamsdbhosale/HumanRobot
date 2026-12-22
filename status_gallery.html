@@ -92,9 +92,10 @@
   <main>
     <div class="intro">
       <h2>Image Gallery</h2>
-      <span class="count">45 images</span>
+      <span class="count">46 images</span>
     </div>
     <section class="gallery" aria-label="Image gallery">
+      <button class="gallery-item" data-index="46" aria-label="Open image s46"><img src="img/s46.png" alt="Gallery image s46" loading="lazy"></button> 
       <button class="gallery-item" data-index="45" aria-label="Open image s45"><img src="img/s45.png" alt="Gallery image s45" loading="lazy"></button> 
       <button class="gallery-item" data-index="44" aria-label="Open image s44"><img src="img/s44.png" alt="Gallery image s44" loading="lazy"></button> 
       <button class="gallery-item" data-index="43" aria-label="Open image s43"><img src="img/s43.png" alt="Gallery image s43" loading="lazy"></button> 
@@ -153,7 +154,7 @@
 
   <script>
     (() => {
-      const imageSources = Array.from({ length: 45 }, (_, i) => `img/s${45 - i}.png`);
+      const imageSources = Array.from({ length: 46 }, (_, i) => `img/s${46 - i}.png`);
       const lightbox = document.getElementById("lightbox");
       const lightboxImage = document.getElementById("lightboxImage");
       const counter = document.getElementById("imageCounter");
@@ -162,7 +163,7 @@
       function showImage(index) {
         currentIndex = (index + imageSources.length) % imageSources.length;
         lightboxImage.src = imageSources[currentIndex];
-        lightboxImage.alt = `Gallery image ${45 - currentIndex}`;
+        lightboxImage.alt = `Gallery image ${46 - currentIndex}`;
         counter.textContent = `${currentIndex + 1} / ${imageSources.length}`;
       }
       function openViewer(index) {
